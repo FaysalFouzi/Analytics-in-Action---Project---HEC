@@ -10,9 +10,9 @@ A simulation study of the entry phase of a sold-out concert, built in FlexSim.
 
 | File | Content |
 |---|---|
-| `Alhambra_Summary.pdf` | Two-page summary of the project |
-| `Alhambra_Crowd_Flow_Presentation.pdf` | Final presentation (23 slides) |
-| `Alhambra_Simulation.mp4` | 30-second recording of the FlexSim model running |
+| [`Alhambra_Summary.pdf`](Alhambra_Summary.pdf) | Two-page summary of the project |
+| [Final presentation](ALHAMBRA%20GENEVA%20CROWD%20FLOW%20OPTIMIZATION%20OPTIMIZATION%20Presented%20by%20Gabriel%20Mercier%2C%20Rayan%20Jaouli%2C%20Yu%20Lin%20%26%20Faysal%20Fouz-3.pdf) | Final presentation (23 slides) |
+| [`Alhambra_Simulation.mp4`](Alhambra_Simulation.mp4) | 30-second recording of the FlexSim model running |
 
 ## The question
 
